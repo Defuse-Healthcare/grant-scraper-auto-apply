@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find C:UsersJosephDesktopnew_project -type f -name *.json -o -name *.md -o -name Makefile -o -name *.toml -o -name *.yaml -o -name *.yml)",
+      "Bash(python3 -c \":*)",
+      "Bash(where node:*)",
+      "Bash(python -c \":*)",
+      "Read(//c/Users/Joseph/Desktop/**)",
+      "Bash(python:*)"
+    ]
+  }
+}
